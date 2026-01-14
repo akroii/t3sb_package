@@ -1,0 +1,62 @@
+# IDE, System
+*~
+*.bak
+*.swp
+.DS_Store
+#
+# Ignore by common IDEs used directories/files
+nbproject
+*.idea
+*.project
+*.vscode
+*.code-workspace
+.buildpath
+.settings
+.TemporaryItems
+.webprj
+.fleet
+.public
+#
+# Temporary files and folders
+/.cache
+.php_cs.cache
+.php-cs-fixer.cache
+.sass-cache
+.session
+*.log
+#
+# Ignore build stuff
+/.ddev/*
+
+# env files
+.env
+.env.local
+
+# Purchased extensions
+auth.json
+
+# Configuration
+/config/parameters.yml
+
+# Composer
+/vendor/
+
+# Contao Manager
+/contao-manager/
+/bin/
+
+# Generated folders
+/assets/
+/files/static/
+/files/export/
+/files/protected/
+/public/*
+!/public/.htaccess
+/system/*
+!/system/config/
+/system/config/tcpdf.php
+/var/
+/web/
+
+# Skip files
+/system/modules/*/.skip

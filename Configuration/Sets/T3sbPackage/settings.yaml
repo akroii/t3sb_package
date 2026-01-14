@@ -1,0 +1,10 @@
+bootstrap.cdn.enable: false
+
+bootstrap.optimize.progress: false
+bootstrap.optimize.tooltip: false
+bootstrap.optimize.popover: false
+bootstrap.optimize.placeholders: false
+
+bootstrap.view.layoutRootPath: EXT:t3sb_package/Resources/Private/Layouts/
+bootstrap.view.templateRootPath: EXT:t3sb_package/Resources/Private/Templates/
+bootstrap.view.partialRootPath: EXT:t3sb_package/Resources/Private/Partials/

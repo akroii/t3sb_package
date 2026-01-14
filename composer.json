@@ -1,0 +1,25 @@
+{
+    "name": "t3sbs/t3sb-package",
+    "type": "typo3-cms-extension",
+    "description": "Use this site package 't3sb_package' instead of '/fileadmin' for outsourced files from 'CDN to local' and 'Custom SCSS'",
+    "homepage": "",
+    "license": ["GPL-2.0-or-later"],
+    "keywords": ["t3sbootstrap"],
+    "require": {
+        "typo3/cms-core": "^12.4 || ^13.4"
+    }
+  ,
+  "require-dev": {
+    "roave/security-advisories": "dev-latest"
+  },
+    "autoload": {
+      "psr-4": {
+          "T3SBS\\T3sbPackage\\": "Classes/"
+      }
+    },
+    "extra": {
+      "typo3/cms": {
+          "extension-key": "t3sb_package"
+      }
+    }
+}

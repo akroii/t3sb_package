@@ -1,0 +1,17 @@
+# Overwrite or extend variables in the BootstrapProcessor
+#lib.contentElement.dataProcessing.2000 = T3SBS\T3sbPackage\DataProcessing\BootstrapVariablesProcessor
+
+# Overwrite or extend variables in the ConfigProcessor
+#page.10.dataProcessing.3000 = T3SBS\T3sbPackage\DataProcessing\ConfigVariablesProcessor
+
+
+#page.meta.robots = noindex, nofollow
+
+/*
+config {
+	contentObjectExceptionHandler = 0
+	#admPanel = 1
+	#no_cache = 1
+	#debug = 1
+}
+*/
