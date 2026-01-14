@@ -1,5 +1,5 @@
 {
-    "name": "t3sbs/t3sb-package",
+    "name": "akroii/t3sb_package",
     "type": "typo3-cms-extension",
     "description": "Use this site package 't3sb_package' instead of '/fileadmin' for outsourced files from 'CDN to local' and 'Custom SCSS'",
     "homepage": "",
